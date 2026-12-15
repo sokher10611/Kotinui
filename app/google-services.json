@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884583656461",
+    "project_id": "kotini-55614",
+    "storage_bucket": "kotini-55614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884583656461:android:7607acaad5724600c03944",
+        "android_client_info": {
+          "package_name": "com.sokher.mychat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0g5bw4kTgn_EPzD1wMxSDOypHa--6w6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
